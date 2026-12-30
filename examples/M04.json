@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "video": "varnamala.webm",
+    "aksharas": [
+        {"group": "Vokale", "devanagari": "इ", "iast": "i", "start": 38500, "end": 44100},
+        {"group": "Retroflexe", "devanagari": "ट", "iast": "ṭa", "start": 360400, "end": 365200},
+        {"group": "Hauchlaut", "devanagari": "ह", "iast": "ha", "start": 629700, "end": 635000},
+        {"group": "Konjunkte", "devanagari": "ज्ञ", "iast": "jña", "start": 679600, "end": 685900}
+    ]
+}
